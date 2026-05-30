@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ketan 👋
 
-<!--
-**Ketan37-31/Ketan37-31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Computer Engineering Student
 
-Here are some ideas to get you started:
+## Interests
+- Robotics
+- IoT
+- Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🚁 Autonomous Drone
+
+🤖 Robotic Car
+
+🗑️ Smart Dustbin
+
+🌐 Portfolio Website (Coming Soon)
